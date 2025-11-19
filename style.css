@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #fff5f8;
+  font-family: 'Zeyada', cursive;
+}
+
+/* START SCREEN */
+#start-screen {
+  position: fixed;
+  inset: 0;
+  background: #ffe1eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 999;
+}
+
+#start-screen p {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+/* PAPER AREA */
+#papers {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+/* PAPER */
+.paper {
+  position: absolute;
+  width: 320px;
+  min-height: 220px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+  font-size: 22px;
+  cursor: grab;
+  transition: 0.2s;
+}
+
+/* Decorations */
+.sticker {
+  position: absolute;
+  width: 60px;
+  pointer-events: none;
+  opacity: 0.95;
+}
